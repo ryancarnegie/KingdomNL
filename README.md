@@ -73,3 +73,4 @@ Unity 6 · C# · Universal Render Pipeline (2D) · HLSL · Unity Input System
 - **Knight and horse sprites:** *Knight and Horse* by ARTIST NAME (add link)
 
 All code is my own. This is a learning project inspired by *Kingdom: New Lands* and is not affiliated with its developers.
+
